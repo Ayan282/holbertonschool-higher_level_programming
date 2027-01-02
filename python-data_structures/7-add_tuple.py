@@ -18,4 +18,4 @@ def add_tuple(tuple_a=(), tuple_b=()):
         second_b = 0
     sum_1 = first_a + first_b
     sum_2 = second_a + second_b
-    return(sum_1, sum_2)
+    return (sum_1, sum_2)
