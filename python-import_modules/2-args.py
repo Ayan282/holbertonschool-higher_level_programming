@@ -1,0 +1,12 @@
+#!/usr/bin/python3
+import sys
+if __name__ == "__main__":
+    lensys = len(sys.argv) - 1
+    if lensys == 0:
+        print("0 arguments.")
+    elif lensys == 1:
+        print("1 argument:")
+    else:
+        print("{} arguments:".format(lensys))
+    for i in range(1, len(sys.argv)):
+        print("{}: {}".format(i, sys.argv[i]))
